@@ -1,0 +1,8 @@
+# Generated extraction and translation work files are kept locally for review.
+extracted/
+translation/text-inventory.json
+translation/workset.jsonl
+translation/translation-candidates.jsonl
+patch/payload/overlay/*
+!patch/payload/overlay/.gitkeep
+*.pck
