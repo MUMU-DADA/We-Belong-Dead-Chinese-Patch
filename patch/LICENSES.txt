@@ -1,0 +1,7 @@
+We Belong Dead Chinese Patch - preparation license manifest
+
+The patch scripts are provided for this project without warranty. Third-party
+font files and any rebuilt game resources must be listed here with their actual
+license text before release. No third-party font is included in this package;
+the current payload uses the game's existing font resources and translated
+dialogue text.

@@ -1,0 +1,14 @@
+; Minimal helper project used only during translation preparation.
+; It mounts the game's Godot PCK through the engine API.
+[application]
+config/name="We Belong Dead Chinese Patch Extractor"
+run/main_scene="res://extractor.gd"
+
+[display]
+window/size/viewport_width=640
+window/size/viewport_height=360
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+

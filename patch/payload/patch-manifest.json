@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "source_game": "We Belong Dead",
+  "source_pck": "We Belong Dead.pck",
+  "overlay": [
+    ".godot/exported/133200997/export-2171f9ad5db36042ba5bfe991db0b92c-VNGlobal.scn",
+    ".godot/exported/133200997/export-2eb3373091311b233fea93475c399c90-MainMenu.scn",
+    ".godot/exported/133200997/export-9b40fc758047ead916e9c68c4b1d9e30-save_menu.scn",
+    ".godot/exported/133200997/export-a18b8d6bbd416b5e19b5414345c40918-balloon.scn",
+    ".godot/exported/133200997/export-d99633e7300eac918146c03e34c9b42b-00.Splash.scn",
+    ".godot/imported/Foxlite Script.otf-7ff5de768a6fc9667b9559c217d7a6d6.fontdata",
+    ".godot/imported/GogoDatingSim.dialogue-ee9be62ae8a0c276ba6af4a52a733a2c.tres",
+    ".godot/imported/Test.dialogue-f96b0bb4f0c1518d01b3177e06b7319b.tres",
+    ".godot/imported/ToxicYuri2025.dialogue-2d17ee24db51c9a00f872a63ea22c6fa.tres",
+    ".godot/imported/WeBelongDead.dialogue-604f9a97c14ab7272536d6a0b39ee4b8.tres"
+  ],
+  "notes": "Generated from the completed workset; the installer rebuilds the PCK locally."
+}
