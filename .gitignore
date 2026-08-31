@@ -1,8 +1,32 @@
 # Generated extraction and translation work files are kept locally for review.
 extracted/
+**/.godot/
+**/__pycache__/
+*.py[cod]
 translation/text-inventory.json
 translation/workset.jsonl
 translation/translation-candidates.jsonl
+translation/_translation-decoded.bin
 patch/payload/overlay/*
 !patch/payload/overlay/.gitkeep
+
+# Local tool runtimes and unpacked dependency environments.
+tools/vendor/
+tools/_vendor/
+tools/zstd_lib/
+.venv/
+venv/
+.pytest_cache/
+.env
+
+# Local game/build artifacts and archives.
 *.pck
+*.exe
+*.dll
+*.zip
+*.log
+*.tmp
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
